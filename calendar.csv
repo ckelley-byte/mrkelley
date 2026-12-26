@@ -43,7 +43,7 @@ date,end,class,type,title,link,note
 2027-01-25,,Algebra 2 CP,Lesson,Lesson 5-4: The Remainder and Factor Theorems,#algebra-2-lesson-5-4,Tentative
 2027-01-26,,Algebra 1,Lesson,Lesson 7-3: Elimination Using Addition and Subtraction,#lesson-7-3,Tentative
 2027-01-26,2027-01-27,Algebra 2 CP,Lesson,Lesson 5-5: Roots and Zeros,#algebra-2-lesson-5-5,Tentative
-2027-01-27,,Algebra 1,Quiz,Quiz on Lessons 7-1 to 7-3,#module-7,Tentative
+2027-01-27,,Algebra 1,Quiz,Quiz on Lessons 7-1 to 7-3,#quiz-review-7,Tentative
 2027-01-28,,Algebra 1,Lesson,Lesson 7-4: Elimination Using Multiplication,#lesson-7-4,Tentative
 2027-01-28,,Algebra 2 CP,Review,Module 5 Review,#algebra-2-review-5,Tentative
 2027-01-28,,Algebra 3 CP,Review,Chapter 5 Test Review,#algebra-3-review-5,Tentative
@@ -67,7 +67,7 @@ date,end,class,type,title,link,note
 2027-02-10,,Algebra 1,Lesson,Lesson 8-4: Rational Exponents,#lesson-8-4,Tentative
 2027-02-10,2027-02-11,Algebra 2 CP,Lesson,Lesson 6-4: Graphing Radical Functions,#algebra-2-lesson-6-4,Tentative
 2027-02-10,,Algebra 3 CP,Lesson,Section 7.4: The Other Trigonometric Functions,https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-4-the-other-trigonometric-functions,Tentative
-2027-02-11,,Algebra 1,Quiz,Quiz on Lessons 8-1 to 8-4,#module-8,Tentative
+2027-02-11,,Algebra 1,Quiz,Quiz on Lessons 8-1 to 8-4,#quiz-review-8,Tentative
 2027-02-11,,Algebra 3 CP,Review,Chapter 7 Test Review,,Tentative
 2027-02-12,,Algebra 1,Lesson,Lesson 8-5: Simplifying Radical Expressions,#lesson-8-5,Tentative
 2027-02-12,,Algebra 2 CP,Lesson,Lesson 6-5: Operations with Radical Expressions,#algebra-2-lesson-6-5,Tentative
@@ -97,7 +97,7 @@ date,end,class,type,title,link,note
 2027-03-03,2027-03-04,Algebra 1,Lesson,Lesson 9-3: Writing Exponential Functions,#lesson-9-3,Tentative
 2027-03-03,2027-03-04,Algebra 2 CP,Lesson,Lesson 7-3: Special Exponential Functions,#algebra-2-lesson-7-3,Tentative
 2027-03-03,2027-03-05,Algebra 3 CP,Lesson,Section 9.1: Simplifying and Verifying Trigonometric Identities,https://openstax.org/books/algebra-and-trigonometry-2e/pages/9-1-verifying-trigonometric-identities-and-using-trigonometric-identities-to-simplify-trigonometric-expressions,Tentative
-2027-03-05,,Algebra 1,Quiz,Quiz on Lessons 9-1 to 9-3,#module-9,Tentative
+2027-03-05,,Algebra 1,Quiz,Quiz on Lessons 9-1 to 9-3,#quiz-review-9,Tentative
 2027-03-05,2027-03-08,Algebra 2 CP,Lesson,Lesson 7-5: Modeling Data,#algebra-2-lesson-7-5,Tentative
 2027-03-08,,Algebra 1,Lesson,Lesson 9-4: Transforming Exponential Expressions,#lesson-9-4,Tentative
 2027-03-08,2027-03-09,Algebra 3 CP,Lesson,Section 9.2: Sum and Difference Identities,https://openstax.org/books/algebra-and-trigonometry-2e/pages/9-2-sum-and-difference-identities,Tentative
@@ -124,7 +124,7 @@ date,end,class,type,title,link,note
 2027-03-22,2027-03-23,Algebra 2 CP,Lesson,Lesson 8-4: Natural Logarithms,#algebra-2-lesson-8-4,Tentative
 2027-03-22,,Algebra 3 CP,Test,Chapter 9 Test: Trigonometric Identities and Equations,,Tentative
 2027-03-23,,Algebra 3 CP,Lesson,Section 6.1: Exponential Functions,https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-1-exponential-functions,Tentative
-2027-03-24,,Algebra 1,Quiz,Quiz on Lessons 10-1 to 10-4,#module-10,Tentative
+2027-03-24,,Algebra 1,Quiz,Quiz on Lessons 10-1 to 10-4,#quiz-review-10,Tentative
 2027-03-24,2027-03-25,Algebra 2 CP,Lesson,Lesson 8-5: Using Exponential and Logarithmic Functions,#algebra-2-lesson-8-5,Tentative
 2027-03-24,,Algebra 3 CP,Lesson,Section 6.2: Graphs of Exponential Functions,https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-2-graphs-of-exponential-functions,Tentative
 2027-03-25,,School,Event,Grandparents' Day (early dismissal),,
@@ -155,7 +155,7 @@ date,end,class,type,title,link,note
 2027-04-16,2027-04-19,Algebra 1,Lesson,Lesson 11-4: Solving Quadratic Equations by Factoring,#lesson-11-4,Tentative
 2027-04-16,2027-04-19,Algebra 2 CP,Lesson,Lesson 9-5: Variation,#algebra-2-lesson-9-5,Tentative
 2027-04-19,,Algebra 3 CP,Review,Chapter 6 Test Review,,Tentative
-2027-04-20,,Algebra 1,Quiz,Quiz on Lessons 11-1 to 11-4,#module-11,Tentative
+2027-04-20,,Algebra 1,Quiz,Quiz on Lessons 11-1 to 11-4,#quiz-review-11,Tentative
 2027-04-20,2027-04-21,Algebra 2 CP,Lesson,Lesson 9-6: Solving Rational Equations and Inequalities,#algebra-2-lesson-9-6,Tentative
 2027-04-20,,Algebra 3 CP,Test,Chapter 6 Test: Exponential and Logarithmic Functions,,Tentative
 2027-04-21,,Algebra 1,Lesson,Lesson 11-5: Solving Quadratic Equations by Completing the Square,#lesson-11-5,Tentative
@@ -172,7 +172,7 @@ date,end,class,type,title,link,note
 2027-05-04,,Algebra 1,Lesson,Lesson 12-2: Representing Data,#lesson-12-2,Tentative
 2027-05-05,,Algebra 1,Lesson,Lesson 12-3: Using Data,#lesson-12-3,Tentative
 2027-05-06,,Algebra 1,Lesson,Lesson 12-4: Measures of Spread,#lesson-12-4,Tentative
-2027-05-07,,Algebra 1,Quiz,Quiz on Lessons 12-1 to 12-4,#module-12,Tentative
+2027-05-07,,Algebra 1,Quiz,Quiz on Lessons 12-1 to 12-4,#quiz-review-12,Tentative
 2027-05-10,,Algebra 1,Lesson,Lesson 12-5: Distributions of Data,#lesson-12-5,Tentative
 2027-05-11,2027-05-12,Algebra 1,Lesson,Lesson 12-6: Comparing Sets of Data,#lesson-12-6,Tentative
 2027-05-13,,Algebra 1,Lesson,Lesson 12-7: Summarizing Categorical Data,#lesson-12-7,Tentative
