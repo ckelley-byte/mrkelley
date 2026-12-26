@@ -17,9 +17,9 @@ date,end,class,type,title,link,note
 2027-01-06,,Algebra 1,Lesson,Lesson 6-2: Solving Multi-Step Inequalities,#lesson-6-2,
 2027-01-07,,Algebra 1,Lesson,Lesson 6-3: Solving Compound Inequalities,#lesson-6-3,
 2027-01-07,2027-01-08,Algebra 2 CP,Lesson,Lesson 4-4: Dividing Polynomials,#algebra-2-lesson-4-4,Tentative
-2027-01-08,,Algebra 1,Review,Review of Lessons 6-1 to 6-3,#module-6,
+2027-01-08,,Algebra 1,Review,Review of Lessons 6-1 to 6-3,#quiz-review-6,
 2027-01-08,,Algebra 3 CP,Lesson,Section 5.2: Power Functions and Polynomial Functions,#algebra-3-lesson-5-2,Tentative
-2027-01-11,,Algebra 1,Quiz,Quiz on Lessons 6-1 to 6-3,#module-6,
+2027-01-11,,Algebra 1,Quiz,Quiz on Lessons 6-1 to 6-3,#quiz-review-6,
 2027-01-11,,Algebra 2 CP,Lesson,Lesson 4-5: Powers of Binomials,#algebra-2-lesson-4-5,Tentative
 2027-01-11,,Algebra 3 CP,Lesson,Section 5.3: Graphs of Polynomial Functions,#algebra-3-lesson-5-3,Tentative
 2027-01-12,2027-01-13,Algebra 1,Lesson,Lesson 6-4: Solving Absolute Value Inequalities,#lesson-6-4,
@@ -36,7 +36,7 @@ date,end,class,type,title,link,note
 2027-01-19,2027-01-21,Algebra 3 CP,Lesson,Section 5.5: Zeros of Polynomial Functions,#algebra-3-lesson-5-5,Tentative
 2027-01-20,,Algebra 1,Test,Module 6 Test: Linear Inequalities,#review-6,
 2027-01-21,,Algebra 2 CP,Lesson,Lesson 5-3: Proving Polynomial Identities,#algebra-2-lesson-5-3,Tentative
-2027-01-22,,Algebra 2 CP,Quiz,Quiz on Lessons 5-1 to 5-3,#algebra-2-module-5,Tentative
+2027-01-22,,Algebra 2 CP,Quiz,Quiz on Lessons 5-1 to 5-3,#algebra-2-quiz-review-5,Tentative
 2027-01-22,2027-01-27,Algebra 3 CP,Lesson,Section 5.6: Rational Functions,#algebra-3-lesson-5-6,Tentative
 2027-01-25,,Algebra 2 CP,Lesson,Lesson 5-4: The Remainder and Factor Theorems,#algebra-2-lesson-5-4,Tentative
 2027-01-26,2027-01-27,Algebra 2 CP,Lesson,Lesson 5-5: Roots and Zeros,#algebra-2-lesson-5-5,Tentative
@@ -44,79 +44,79 @@ date,end,class,type,title,link,note
 2027-01-28,,Algebra 3 CP,Review,Chapter 5 Test Review,#algebra-3-review-5,Tentative
 2027-01-29,,Algebra 2 CP,Test,Module 5 Test: Polynomial Equations,#algebra-2-review-5,Tentative
 2027-01-29,,Algebra 3 CP,Test,Chapter 5 Test: Polynomial and Rational Functions,,Tentative
-2027-02-01,2027-02-02,Algebra 2 CP,Lesson,Lesson 6-1: Operations on Functions,,Tentative
+2027-02-01,2027-02-02,Algebra 2 CP,Lesson,Lesson 6-1: Operations on Functions,#algebra-2-lesson-6-1,Tentative
 2027-02-01,,Algebra 3 CP,Lesson,Section 7.1: Angles,https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-1-angles,Tentative
 2027-02-02,2027-02-03,Algebra 3 CP,Lesson,Section 7.2: Right Triangle Trigonometry,https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-2-right-triangle-trigonometry,Tentative
-2027-02-03,2027-02-04,Algebra 2 CP,Lesson,Lesson 6-2: Inverse Relations and Functions,,Tentative
+2027-02-03,2027-02-04,Algebra 2 CP,Lesson,Lesson 6-2: Inverse Relations and Functions,#algebra-2-lesson-6-2,Tentative
 2027-02-04,,Algebra 3 CP,Review,Quiz Review: Sections 7.1 and 7.2,,Tentative
-2027-02-05,2027-02-08,Algebra 2 CP,Lesson,Lesson 6-3: nth Roots and Rational Exponents,,Tentative
+2027-02-05,2027-02-08,Algebra 2 CP,Lesson,Lesson 6-3: nth Roots and Rational Exponents,#algebra-2-lesson-6-3,Tentative
 2027-02-05,,Algebra 3 CP,Quiz,Quiz on Sections 7.1 and 7.2,,Tentative
 2027-02-08,2027-02-09,Algebra 3 CP,Lesson,Section 7.3: Unit Circle,https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-3-unit-circle,Tentative
-2027-02-09,,Algebra 2 CP,Quiz,Quiz on Lessons 6-1 to 6-3,,Tentative
-2027-02-10,2027-02-11,Algebra 2 CP,Lesson,Lesson 6-4: Graphing Radical Functions,,Tentative
+2027-02-09,,Algebra 2 CP,Quiz,Quiz on Lessons 6-1 to 6-3,#algebra-2-quiz-review-6,Tentative
+2027-02-10,2027-02-11,Algebra 2 CP,Lesson,Lesson 6-4: Graphing Radical Functions,#algebra-2-lesson-6-4,Tentative
 2027-02-10,,Algebra 3 CP,Lesson,Section 7.4: The Other Trigonometric Functions,https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-4-the-other-trigonometric-functions,Tentative
 2027-02-11,,Algebra 3 CP,Review,Chapter 7 Test Review,,Tentative
-2027-02-12,,Algebra 2 CP,Lesson,Lesson 6-5: Operations with Radical Expressions,,Tentative
+2027-02-12,,Algebra 2 CP,Lesson,Lesson 6-5: Operations with Radical Expressions,#algebra-2-lesson-6-5,Tentative
 2027-02-12,,Algebra 3 CP,Test,Chapter 7 Test: The Unit Circle,,Tentative
 2027-02-15,2027-02-16,School,Holiday,Presidents' Day Holiday (offices closed),,
-2027-02-17,,Algebra 2 CP,Lesson,Lesson 6-5: Operations with Radical Expressions,,Tentative
+2027-02-17,,Algebra 2 CP,Lesson,Lesson 6-5: Operations with Radical Expressions,#algebra-2-lesson-6-5,Tentative
 2027-02-17,2027-02-18,Algebra 3 CP,Lesson,Section 8.1: Graphs of the Sine and Cosine Functions,https://openstax.org/books/algebra-and-trigonometry-2e/pages/8-1-graphs-of-the-sine-and-cosine-functions,Tentative
-2027-02-18,2027-02-19,Algebra 2 CP,Lesson,Lesson 6-6: Solving Radical Equations,,Tentative
+2027-02-18,2027-02-19,Algebra 2 CP,Lesson,Lesson 6-6: Solving Radical Equations,#algebra-2-lesson-6-6,Tentative
 2027-02-19,2027-02-22,Algebra 3 CP,Lesson,Section 8.2: Graphs of the Other Trigonometric Functions,https://openstax.org/books/algebra-and-trigonometry-2e/pages/8-2-graphs-of-the-other-trigonometric-functions,Tentative
-2027-02-22,,Algebra 2 CP,Review,Module 6 Review,,Tentative
-2027-02-23,,Algebra 2 CP,Test,Module 6 Test: Inverses and Radical Functions,,Tentative
+2027-02-22,,Algebra 2 CP,Review,Module 6 Review,#algebra-2-review-6,Tentative
+2027-02-23,,Algebra 2 CP,Test,Module 6 Test: Inverses and Radical Functions,#algebra-2-review-6,Tentative
 2027-02-23,,Algebra 3 CP,Review,Quiz Review: Sections 8.1 and 8.2,,Tentative
-2027-02-24,2027-02-25,Algebra 2 CP,Lesson,Lesson 7-1: Graphing Exponential Functions,,Tentative
+2027-02-24,2027-02-25,Algebra 2 CP,Lesson,Lesson 7-1: Graphing Exponential Functions,#algebra-2-lesson-7-1,Tentative
 2027-02-24,,Algebra 3 CP,Quiz,Quiz on Sections 8.1 and 8.2,,Tentative
 2027-02-25,2027-02-26,Algebra 3 CP,Lesson,Section 8.3: Inverse Trigonometric Functions,https://openstax.org/books/algebra-and-trigonometry-2e/pages/8-3-inverse-trigonometric-functions,Tentative
-2027-02-26,2027-03-01,Algebra 2 CP,Lesson,Lesson 7-2: Solving Exponential Equations and Inequalities,,Tentative
+2027-02-26,2027-03-01,Algebra 2 CP,Lesson,Lesson 7-2: Solving Exponential Equations and Inequalities,#algebra-2-lesson-7-2,Tentative
 2027-03-01,,Algebra 3 CP,Review,Chapter 8 Test Review,,Tentative
-2027-03-02,,Algebra 2 CP,Quiz,Quiz on Lessons 7-1 and 7-2,,Tentative
+2027-03-02,,Algebra 2 CP,Quiz,Quiz on Lessons 7-1 and 7-2,#algebra-2-quiz-review-7,Tentative
 2027-03-02,,Algebra 3 CP,Test,Chapter 8 Test: Periodic Functions,,Tentative
-2027-03-03,2027-03-04,Algebra 2 CP,Lesson,Lesson 7-3: Special Exponential Functions,,Tentative
+2027-03-03,2027-03-04,Algebra 2 CP,Lesson,Lesson 7-3: Special Exponential Functions,#algebra-2-lesson-7-3,Tentative
 2027-03-03,2027-03-05,Algebra 3 CP,Lesson,Section 9.1: Simplifying and Verifying Trigonometric Identities,https://openstax.org/books/algebra-and-trigonometry-2e/pages/9-1-verifying-trigonometric-identities-and-using-trigonometric-identities-to-simplify-trigonometric-expressions,Tentative
-2027-03-05,2027-03-08,Algebra 2 CP,Lesson,Lesson 7-5: Modeling Data,,Tentative
+2027-03-05,2027-03-08,Algebra 2 CP,Lesson,Lesson 7-5: Modeling Data,#algebra-2-lesson-7-5,Tentative
 2027-03-08,2027-03-09,Algebra 3 CP,Lesson,Section 9.2: Sum and Difference Identities,https://openstax.org/books/algebra-and-trigonometry-2e/pages/9-2-sum-and-difference-identities,Tentative
-2027-03-09,,Algebra 2 CP,Review,Module 7 Review,,Tentative
+2027-03-09,,Algebra 2 CP,Review,Module 7 Review,#algebra-2-review-7,Tentative
 2027-03-10,,School,Event,End of Quarter 3,,
-2027-03-10,,Algebra 2 CP,Test,Module 7 Test: Exponential Functions,,Tentative
+2027-03-10,,Algebra 2 CP,Test,Module 7 Test: Exponential Functions,#algebra-2-review-7,Tentative
 2027-03-10,,Algebra 3 CP,Review,Quiz Review: Sections 9.1 and 9.2,,Tentative
-2027-03-11,2027-03-12,Algebra 2 CP,Lesson,Lesson 8-1: Logarithms and Logarithmic Functions,,Tentative
+2027-03-11,2027-03-12,Algebra 2 CP,Lesson,Lesson 8-1: Logarithms and Logarithmic Functions,#algebra-2-lesson-8-1,Tentative
 2027-03-11,,Algebra 3 CP,Quiz,Quiz on Sections 9.1 and 9.2,,Tentative
 2027-03-12,2027-03-15,Algebra 3 CP,Lesson,"Section 9.3: Double-Angle, Half-Angle, and Reduction Formulas",https://openstax.org/books/algebra-and-trigonometry-2e/pages/9-3-double-angle-half-angle-and-reduction-formulas,Tentative
-2027-03-15,2027-03-16,Algebra 2 CP,Lesson,Lesson 8-2: Properties of Logarithms,,Tentative
+2027-03-15,2027-03-16,Algebra 2 CP,Lesson,Lesson 8-2: Properties of Logarithms,#algebra-2-lesson-8-2,Tentative
 2027-03-16,2027-03-18,Algebra 3 CP,Lesson,Section 9.5: Solving Trigonometric Equations,https://openstax.org/books/algebra-and-trigonometry-2e/pages/9-5-solving-trigonometric-equations,Tentative
-2027-03-17,2027-03-18,Algebra 2 CP,Lesson,Lesson 8-3: Common Logarithms,,Tentative
-2027-03-19,,Algebra 2 CP,Quiz,Quiz on Lessons 8-1 to 8-3,,Tentative
+2027-03-17,2027-03-18,Algebra 2 CP,Lesson,Lesson 8-3: Common Logarithms,#algebra-2-lesson-8-3,Tentative
+2027-03-19,,Algebra 2 CP,Quiz,Quiz on Lessons 8-1 to 8-3,#algebra-2-quiz-review-8,Tentative
 2027-03-19,,Algebra 3 CP,Review,Chapter 9 Test Review,,Tentative
-2027-03-22,2027-03-23,Algebra 2 CP,Lesson,Lesson 8-4: Natural Logarithms,,Tentative
+2027-03-22,2027-03-23,Algebra 2 CP,Lesson,Lesson 8-4: Natural Logarithms,#algebra-2-lesson-8-4,Tentative
 2027-03-22,,Algebra 3 CP,Test,Chapter 9 Test: Trigonometric Identities and Equations,,Tentative
 2027-03-23,,Algebra 3 CP,Lesson,Section 6.1: Exponential Functions,https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-1-exponential-functions,Tentative
-2027-03-24,2027-03-25,Algebra 2 CP,Lesson,Lesson 8-5: Using Exponential and Logarithmic Functions,,Tentative
+2027-03-24,2027-03-25,Algebra 2 CP,Lesson,Lesson 8-5: Using Exponential and Logarithmic Functions,#algebra-2-lesson-8-5,Tentative
 2027-03-24,,Algebra 3 CP,Lesson,Section 6.2: Graphs of Exponential Functions,https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-2-graphs-of-exponential-functions,Tentative
 2027-03-25,,School,Event,Grandparents' Day (early dismissal),,
 2027-03-25,,Algebra 3 CP,Lesson,Section 6.3: Logarithmic Functions,https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-3-logarithmic-functions,Tentative
 2027-03-26,,School,Holiday,Good Friday (offices closed),,
 2027-03-29,2027-04-02,School,Holiday,Spring Break,,
-2027-04-05,,Algebra 2 CP,Review,Module 8 Review,,Tentative
+2027-04-05,,Algebra 2 CP,Review,Module 8 Review,#algebra-2-review-8,Tentative
 2027-04-05,,Algebra 3 CP,Lesson,Section 6.4: Graphs of Logarithmic Functions,https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-4-graphs-of-logarithmic-functions,Tentative
-2027-04-06,,Algebra 2 CP,Test,Module 8 Test: Logarithmic Functions,,Tentative
+2027-04-06,,Algebra 2 CP,Test,Module 8 Test: Logarithmic Functions,#algebra-2-review-8,Tentative
 2027-04-06,,Algebra 3 CP,Review,Quiz Review: Sections 6.1 to 6.4,,Tentative
-2027-04-07,2027-04-08,Algebra 2 CP,Lesson,Lesson 9-1: Multiplying and Dividing Rational Expressions,,Tentative
+2027-04-07,2027-04-08,Algebra 2 CP,Lesson,Lesson 9-1: Multiplying and Dividing Rational Expressions,#algebra-2-lesson-9-1,Tentative
 2027-04-07,,Algebra 3 CP,Quiz,Quiz on Sections 6.1 to 6.4,,Tentative
 2027-04-08,2027-04-09,Algebra 3 CP,Lesson,Section 6.5: Logarithmic Properties,https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-5-logarithmic-properties,Tentative
-2027-04-09,2027-04-12,Algebra 2 CP,Lesson,Lesson 9-2: Adding and Subtracting Rational Expressions,,Tentative
+2027-04-09,2027-04-12,Algebra 2 CP,Lesson,Lesson 9-2: Adding and Subtracting Rational Expressions,#algebra-2-lesson-9-2,Tentative
 2027-04-12,2027-04-14,Algebra 3 CP,Lesson,Section 6.6: Exponential and Logarithmic Equations,https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-6-exponential-and-logarithmic-equations,Tentative
-2027-04-13,,Algebra 2 CP,Quiz,Quiz on Lessons 9-1 and 9-2,,Tentative
-2027-04-14,,Algebra 2 CP,Lesson,Lesson 9-3: Graphing Reciprocal Functions,,Tentative
-2027-04-15,,Algebra 2 CP,Lesson,Lesson 9-4: Graphing Rational Functions,,Tentative
+2027-04-13,,Algebra 2 CP,Quiz,Quiz on Lessons 9-1 and 9-2,#algebra-2-quiz-review-9,Tentative
+2027-04-14,,Algebra 2 CP,Lesson,Lesson 9-3: Graphing Reciprocal Functions,#algebra-2-lesson-9-3,Tentative
+2027-04-15,,Algebra 2 CP,Lesson,Lesson 9-4: Graphing Rational Functions,#algebra-2-lesson-9-4,Tentative
 2027-04-15,2027-04-16,Algebra 3 CP,Lesson,Section 6.7: Exponential and Logarithmic Models,https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-7-exponential-and-logarithmic-models,Tentative
-2027-04-16,2027-04-19,Algebra 2 CP,Lesson,Lesson 9-5: Variation,,Tentative
+2027-04-16,2027-04-19,Algebra 2 CP,Lesson,Lesson 9-5: Variation,#algebra-2-lesson-9-5,Tentative
 2027-04-19,,Algebra 3 CP,Review,Chapter 6 Test Review,,Tentative
-2027-04-20,2027-04-21,Algebra 2 CP,Lesson,Lesson 9-6: Solving Rational Equations and Inequalities,,Tentative
+2027-04-20,2027-04-21,Algebra 2 CP,Lesson,Lesson 9-6: Solving Rational Equations and Inequalities,#algebra-2-lesson-9-6,Tentative
 2027-04-20,,Algebra 3 CP,Test,Chapter 6 Test: Exponential and Logarithmic Functions,,Tentative
-2027-04-22,,Algebra 2 CP,Review,Module 9 Review,,Tentative
-2027-04-23,,Algebra 2 CP,Test,Module 9 Test: Rational Functions,,Tentative
+2027-04-22,,Algebra 2 CP,Review,Module 9 Review,#algebra-2-review-9,Tentative
+2027-04-23,,Algebra 2 CP,Test,Module 9 Test: Rational Functions,#algebra-2-review-9,Tentative
 2027-05-03,2027-05-14,School,Exams,AP Exams,,
 2027-05-16,,School,Event,Baccalaureate,,
 2027-05-20,2027-05-21,School,Exams,Final Exams,,
